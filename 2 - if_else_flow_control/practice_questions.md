@@ -19,15 +19,15 @@ R:
 
 - OR
 
-| OP 1 | OP 2 | RESULTADO |
+| OP 1 | OP 2  | RESULTADO |
 --------------------------
-| False| False|  False    |
+| False| False |  False    |
 ---------------------------
-| False| True |  False    |
+| False| True  |  False    |
 ---------------------------
-| True | False|   True    |
+| True | False |   True    |
 ---------------------------
-| True | True |   True    |
+| True | True  |   True    |
 ---------------------------
 
 - NOT
